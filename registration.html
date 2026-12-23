@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 30px auto; padding: 20px; }
+    form { padding: 20px; border: 1px solid #ccc; border-radius: 8px; }
+    label { display: block; margin-top: 12px; font-weight: bold; }
+    input, select, button { margin-top: 6px; padding: 8px; }
+    .gender label { display: inline-block; margin-right: 15px; font-weight: normal; }
+    table { width: 100%; border-collapse: collapse; margin-top: 25px; }
+    th, td { border: 1px solid #777; padding: 10px; text-align: left; }
+    th { background: #e5e7eb; }
+  </style>
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+
+  <form>
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="Enter email" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" placeholder="Enter phone number" required>
+
+    <label for="dob">Date of Birth</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <fieldset class="gender">
+      <legend>Gender</legend>
+      <label><input type="radio" name="gender" value="Male" required> Male</label>
+      <label><input type="radio" name="gender" value="Female"> Female</label>
+      <label><input type="radio" name="gender" value="Other"> Other</label>
+    </fieldset>
+
+    <label for="course">Course</label>
+    <select id="course" name="course" required>
+      <option value="">Select a course</option>
+      <option value="BCA">BCA</option>
+      <option value="BTech">B.Tech</option>
+      <option value="BSc">B.Sc</option>
+      <option value="MCA">MCA</option>
+    </select>
+
+    <br>
+    <button type="submit">Submit</button>
+  </form>
+
+  <h2>Student Details</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Roll Number</th>
+        <th>Course</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Rahul Sharma</td><td>101</td><td>BCA</td></tr>
+      <tr><td>Priya Singh</td><td>102</td><td>B.Tech</td></tr>
+      <tr><td>Amit Kumar</td><td>103</td><td>B.Sc</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>
